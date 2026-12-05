@@ -8,17 +8,19 @@ SK150C Windows Modbus 控制台，支援 ZK-SK150C 電源控制、M0–M10 快�
 
 | 功能 | 入口 |
 |---|---|
-| Windows 最新版 | **[下載 SK150C v1.2.2](https://github.com/ifoundu-tw/SK150C-Control/releases/latest)** |
+| Windows 最新版 | **[下載 SK150C v1.2.3](https://github.com/ifoundu-tw/SK150C-Control/releases/latest)** |
 | 手機 WEB 遠端控制 | **[開啟 https://sk150c-remote.web.app](https://sk150c-remote.web.app)** |
 | 版本政策 | [`version-policy.json`](version-policy.json) |
 
-目前正式版本：`v1.2.2`。正式採用緊湊新版布局，舊版已停止公開與支援。
+目前正式版本：`v1.2.3`。保留 `v1.2.2` 作上一版。
 
-v1.2.2 改採內嵌更新器與使用者同意更新：先進主介面，再背景檢查，右上角閃爍顯示新版號。點擊提示後再按一次同意，才產生更新器並下載安裝。保留 37 個語言／地區選項與淺色／深色外觀；部分長篇提示採用機器翻譯。
+v1.2.3 將中間曲線改為上方 W、下方 V/A，兩張圖共用時間範圍，NOW 在右端。右上計時器放大，輸出模式與保護狀態合併一格；保留採用版的操作與右欄布局，不包含先前未採用的整套 UI 重做。
+
+內嵌更新器及使用者同意更新流程不變：先進主介面，再背景檢查，右上角閃爍顯示新版號。點擊提示後再按一次同意，才產生更新器並下載安裝。保留 37 個語言／地區選項與淺色／深色外觀；部分長篇提示採用機器翻譯。
 
 ## Windows 安裝
 
-1. 從 [Latest Release](https://github.com/ifoundu-tw/SK150C-Control/releases/latest) 下載 `SK150C-WEB-v1.2.2.zip`。
+1. 從 [Latest Release](https://github.com/ifoundu-tw/SK150C-Control/releases/latest) 下載 `SK150C-WEB-v1.2.3.zip`。
 2. 將 ZIP 完整解壓縮到一個可寫入的資料夾，不要直接在 ZIP 內執行。
 3. 執行套件內的主程式，無須額外下載更新器：
 
@@ -39,7 +41,9 @@ v1.2.2 改採內嵌更新器與使用者同意更新：先進主介面，再背�
 5. 連線後可設定電壓、電流、OVP/OCP、充電截止條件與 M0–M10 快捷組。
 6. 確認電源、負載與保護參數後，才使用右下角 `ON` / `OFF` 控制輸出。
 
-![SK150C Windows 控制台](docs/images/sk150c-desktop-v1.2.2.png)
+![SK150C Windows 控制台 v1.2.3](docs/images/sk150c-desktop-v1.2.3.png)
+
+圖中讀值為離線測試示例，非實際連接電源的測量結果。
 
 ## 手機 WEB 遠端控制
 
@@ -85,6 +89,7 @@ WEB 入口：**[https://sk150c-remote.web.app](https://sk150c-remote.web.app)**
 
 - Serial Modbus RTU control, M0–M10 presets, voltage/current settings, protection parameters and applied charge-cutoff settings.
 - Live telemetry and charts, desktop/mobile synchronization, Google-account pairing, and multiple paired PCs per account.
+- v1.2.3 adds stacked W (top) and V/A (bottom) history with NOW at the right edge, a larger timer and a combined mode/protection cell. The screenshot uses simulated offline data.
 - 37 language/region options and light/dark appearance. Some extended messages are machine-translated.
 - An embedded updater and user-controlled updates: the main window opens first, checks for updates in the background, and shows a blinking version notice in the top-right corner without a discovery popup.
 - Click the notice once, then click again to consent. The updater is extracted next to the main executable only after consent. Downloads are SHA-256 verified, and installation restarts the application.

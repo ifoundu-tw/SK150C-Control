@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "latestVersion": "1.2.2",
+  "latestVersion": "1.2.3",
   "minimumVersion": "1.0.0",
   "securityBaseline": 1,
   "minimumSecurityBaseline": 0,
   "mandatoryUpdate": false,
   "releaseUrl": "https://github.com/ifoundu-tw/SK150C-Control/releases/latest",
-  "downloadUrl": "https://github.com/ifoundu-tw/SK150C-Control/releases/download/v1.2.2/SK150C-WEB-v1.2.2.zip",
-  "sha256": "6683FC259DBE99E22868047707DA8076630EEFFEF5A20F59791DC7518DE6E561",
+  "downloadUrl": "https://github.com/ifoundu-tw/SK150C-Control/releases/download/v1.2.3/SK150C-WEB-v1.2.3.zip",
+  "sha256": "AEDFDD9ABCDA6A7165BB016870771254928D9D006F82697E1A9369E06477A017",
   "message": "已有新版本，可依需求同意更新。 Updating is optional."
 }
